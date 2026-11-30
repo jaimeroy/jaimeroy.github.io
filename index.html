@@ -595,12 +595,12 @@
     justify-content: center;
   }
 
-  .pull-quote {
+  .about-content p.pull-quote {
     font-family: var(--serif);
-    font-size: 1.75rem;
+    font-size: clamp(1.5rem, 2.3vw, 1.9rem);
     font-weight: 300;
     font-style: italic;
-    line-height: 1.5;
+    line-height: 1.45;
     color: var(--ink);
     border-left: 2px solid var(--gold);
     padding-left: 1.5rem;
@@ -616,20 +616,6 @@
   }
 
   .about-content p:last-of-type { margin-bottom: 0; }
-
-  .about-tags {
-    display: flex; flex-wrap: wrap;
-    gap: 0.5rem; margin-top: 2rem;
-  }
-
-  .about-tag {
-    font-size: 0.7rem; font-weight: 400;
-    letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--ink-mid);
-    border: 0.5px solid var(--sand-dark);
-    padding: 0.35rem 0.85rem;
-    background: var(--white);
-  }
 
   /* CONTACT */
   #contact {
@@ -933,14 +919,8 @@
     <div class="about-content">
       <div class="section-label">About</div>
       <p class="pull-quote">"The organizations that thrive are the ones where leaders know what they're aiming for — and have the trust and room to get there."</p>
-      <p>I'm an operations leader based in the San Francisco Bay Area, with a career built on turning complexity into clarity — building the systems, teams, and processes that hold up as companies scale. I've led operations across consulting and training companies, built global teams, and done this work across multiple industries and growth stages.</p>
-      <p>I'm genuinely curious about AI as a multiplier for people, not a replacement. Outside of work, I'm a mom, a wife, and a friend — those are the roles I'm most proud of. Work has taken me around the world, and so has my wanderlust. If any of that resonates, I'd love to get to know you and explore what we might build together.</p>
-      <div class="about-tags">
-        <span class="about-tag">San Francisco Bay Area</span>
-        <span class="about-tag">Global experience</span>
-        <span class="about-tag">Executive roles</span>
-        <span class="about-tag">Select consulting</span>
-      </div>
+      <p>I'm a client success and operations leader based in the San Francisco Bay Area, with a career built on turning complexity into clarity — building the systems, teams, and processes that hold up as companies scale. I've led operations across consulting and training companies, built global teams, and done this work across multiple industries and growth stages. I'm also genuinely curious about AI as a multiplier for people, not a replacement.</p>
+      <p>Outside of work, I'm a family girl at heart. You'll usually find me in the kitchen cooking for my crew or out on a trail with my littles in tow. Work has taken me around the world, and so has my wanderlust. If any of that resonates, I'd love to get to know you and explore what we might build together.</p>
     </div>
   </div>
 </section>
